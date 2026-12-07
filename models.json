@@ -1,49 +1,14 @@
 {
-  "generatedAt": "2026-12-06T20:25:32.161Z",
+  "generatedAt": "2026-12-07T07:58:30.976Z",
   "providers": {
     "zen": {
       "name": "OpenCode Zen",
       "baseURL": "https://opencode.ai/inference/openai/v1",
       "free": [
         {
-          "id": "hy4-flash-free",
-          "name": "Hy4 flash Free",
+          "id": "tinsel-alpha-free",
+          "name": "Tinsel Alpha Free",
           "context": 1048576
-        },
-        {
-          "id": "iceman-free",
-          "name": "Iceman Free",
-          "context": 262144
-        },
-        {
-          "id": "nemotron-3.5-lightning-free",
-          "name": "Nemotron 3.5 Lightning Free",
-          "context": 262144
-        },
-        {
-          "id": "deepseek-v4.1-flash-free",
-          "name": "DeepSeek V4.1 Flash Free",
-          "context": 200000
-        },
-        {
-          "id": "subq-savant-1.4-free",
-          "name": "SubQ Savant 1.4 Free",
-          "context": 4194304
-        },
-        {
-          "id": "mimo-v2.6-flash-free",
-          "name": "MiMo-V2.6-Flash Free",
-          "context": 200000
-        },
-        {
-          "id": "flint-40b-free",
-          "name": "Flint 40B Free",
-          "context": 262144
-        },
-        {
-          "id": "big-pickle",
-          "name": "Big Pickle",
-          "context": 200000
         },
         {
           "id": "nemotron-3.5-super-vl-free",
@@ -51,9 +16,9 @@
           "context": 1048576
         },
         {
-          "id": "tidepool-alpha-free",
-          "name": "Tidepool Alpha Free",
-          "context": 1048576
+          "id": "subq-savant-1.4-free",
+          "name": "SubQ Savant 1.4 Free",
+          "context": 4194304
         },
         {
           "id": "seaglass-alpha-free",
@@ -61,9 +26,44 @@
           "context": 1048576
         },
         {
-          "id": "tinsel-alpha-free",
-          "name": "Tinsel Alpha Free",
+          "id": "nemotron-3.5-lightning-free",
+          "name": "Nemotron 3.5 Lightning Free",
+          "context": 262144
+        },
+        {
+          "id": "mimo-v2.6-flash-free",
+          "name": "MiMo-V2.6-Flash Free",
+          "context": 200000
+        },
+        {
+          "id": "big-pickle",
+          "name": "Big Pickle",
+          "context": 200000
+        },
+        {
+          "id": "hy4-flash-free",
+          "name": "Hy4 flash Free",
           "context": 1048576
+        },
+        {
+          "id": "deepseek-v4.1-flash-free",
+          "name": "DeepSeek V4.1 Flash Free",
+          "context": 200000
+        },
+        {
+          "id": "iceman-free",
+          "name": "Iceman Free",
+          "context": 262144
+        },
+        {
+          "id": "tidepool-alpha-free",
+          "name": "Tidepool Alpha Free",
+          "context": 1048576
+        },
+        {
+          "id": "flint-40b-free",
+          "name": "Flint 40B Free",
+          "context": 262144
         }
       ]
     },
