@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:12:12.639Z",
+  "generatedAt": "2026-12-09T03:42:17.056Z",
   "providers": {
     "zen": {
       "name": "OpenCode Zen",
@@ -11,14 +11,14 @@
           "context": 1048576
         },
         {
-          "id": "subq-savant-1.4-free",
-          "name": "SubQ Savant 1.4 Free",
-          "context": 4194304
+          "id": "mimo-v2.6-flash-free",
+          "name": "MiMo-V2.6-Flash Free",
+          "context": 200000
         },
         {
-          "id": "seaglass-alpha-free",
-          "name": "Seaglass Alpha Free",
-          "context": 1048576
+          "id": "nemotron-3.5-lightning-free",
+          "name": "Nemotron 3.5 Lightning Free",
+          "context": 262144
         },
         {
           "id": "iceman-free",
@@ -26,9 +26,9 @@
           "context": 262144
         },
         {
-          "id": "nemotron-3.5-lightning-free",
-          "name": "Nemotron 3.5 Lightning Free",
-          "context": 262144
+          "id": "muse-ember-1.1-free",
+          "name": "Muse Ember 1.1 Free",
+          "context": 1048576
         },
         {
           "id": "big-pickle",
@@ -41,18 +41,13 @@
           "context": 200000
         },
         {
+          "id": "subq-savant-1.4-free",
+          "name": "SubQ Savant 1.4 Free",
+          "context": 4194304
+        },
+        {
           "id": "nemotron-3.5-super-vl-free",
           "name": "Nemotron 3.5 Super VL Free",
-          "context": 1048576
-        },
-        {
-          "id": "tinsel-alpha-free",
-          "name": "Tinsel Alpha Free",
-          "context": 1048576
-        },
-        {
-          "id": "muse-ember-1.1-free",
-          "name": "Muse Ember 1.1 Free",
           "context": 1048576
         },
         {
@@ -61,13 +56,18 @@
           "context": 262144
         },
         {
-          "id": "mimo-v2.6-flash-free",
-          "name": "MiMo-V2.6-Flash Free",
-          "context": 200000
+          "id": "seaglass-alpha-free",
+          "name": "Seaglass Alpha Free",
+          "context": 1048576
         },
         {
           "id": "tidepool-alpha-free",
           "name": "Tidepool Alpha Free",
+          "context": 1048576
+        },
+        {
+          "id": "tinsel-alpha-free",
+          "name": "Tinsel Alpha Free",
           "context": 1048576
         }
       ]
