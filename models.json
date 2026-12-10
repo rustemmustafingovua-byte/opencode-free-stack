@@ -1,34 +1,19 @@
 {
-  "generatedAt": "2026-12-09T20:46:26.359Z",
+  "generatedAt": "2026-12-10T14:23:02.300Z",
   "providers": {
     "zen": {
       "name": "OpenCode Zen",
       "baseURL": "https://opencode.ai/inference/openai/v1",
       "free": [
         {
-          "id": "big-pickle",
-          "name": "Big Pickle",
-          "context": 200000
-        },
-        {
-          "id": "nemotron-3.5-lightning-free",
-          "name": "Nemotron 3.5 Lightning Free",
+          "id": "flint-v1.1-free",
+          "name": "Flint 1.1 Free",
           "context": 262144
         },
         {
-          "id": "flint-40b-free",
-          "name": "Flint 40B Free",
-          "context": 262144
-        },
-        {
-          "id": "hy4-flash-free",
-          "name": "Hy4 flash Free",
-          "context": 1048576
-        },
-        {
-          "id": "seaglass-alpha-free",
-          "name": "Seaglass Alpha Free",
-          "context": 1048576
+          "id": "subq-savant-1.4-free",
+          "name": "SubQ Savant 1.4 Free",
+          "context": 4194304
         },
         {
           "id": "mimo-v2.6-flash-free",
@@ -36,24 +21,9 @@
           "context": 200000
         },
         {
-          "id": "nemotron-3.5-super-vl-free",
-          "name": "Nemotron 3.5 Super VL Free",
+          "id": "seaglass-alpha-free",
+          "name": "Seaglass Alpha Free",
           "context": 1048576
-        },
-        {
-          "id": "deepseek-v4.1-flash-free",
-          "name": "DeepSeek V4.1 Flash Free",
-          "context": 200000
-        },
-        {
-          "id": "tinsel-alpha-free",
-          "name": "Tinsel Alpha Free",
-          "context": 1048576
-        },
-        {
-          "id": "subq-savant-1.4-free",
-          "name": "SubQ Savant 1.4 Free",
-          "context": 4194304
         },
         {
           "id": "tidepool-alpha-free",
@@ -66,9 +36,39 @@
           "context": 1048576
         },
         {
+          "id": "nemotron-3.5-super-vl-free",
+          "name": "Nemotron 3.5 Super VL Free",
+          "context": 1048576
+        },
+        {
           "id": "iceman-free",
           "name": "Iceman Free",
           "context": 262144
+        },
+        {
+          "id": "deepseek-v4.1-flash-free",
+          "name": "DeepSeek V4.1 Flash Free",
+          "context": 200000
+        },
+        {
+          "id": "nemotron-3.5-lightning-free",
+          "name": "Nemotron 3.5 Lightning Free",
+          "context": 262144
+        },
+        {
+          "id": "hy4-flash-free",
+          "name": "Hy4 flash Free",
+          "context": 1048576
+        },
+        {
+          "id": "big-pickle",
+          "name": "Big Pickle",
+          "context": 200000
+        },
+        {
+          "id": "tinsel-alpha-free",
+          "name": "Tinsel Alpha Free",
+          "context": 1048576
         }
       ]
     },
