@@ -1,19 +1,39 @@
 {
-  "generatedAt": "2026-12-11T09:10:42.365Z",
+  "generatedAt": "2026-12-12T05:48:50.129Z",
   "providers": {
     "zen": {
       "name": "OpenCode Zen",
       "baseURL": "https://opencode.ai/inference/openai/v1",
       "free": [
         {
-          "id": "tidepool-alpha-free",
-          "name": "Tidepool Alpha Free",
+          "id": "flint-v1.1-free",
+          "name": "Flint 1.1 Free",
+          "context": 262144
+        },
+        {
+          "id": "deepseek-v4.1-flash-free",
+          "name": "DeepSeek V4.1 Flash Free",
+          "context": 200000
+        },
+        {
+          "id": "hy4-flash-free",
+          "name": "Hy4 flash Free",
           "context": 1048576
         },
         {
-          "id": "iceman-free",
-          "name": "Iceman Free",
-          "context": 262144
+          "id": "muse-ember-1.1-free",
+          "name": "Muse Ember 1.1 Free",
+          "context": 1048576
+        },
+        {
+          "id": "subq-savant-1.4-free",
+          "name": "SubQ Savant 1.4 Free",
+          "context": 4194304
+        },
+        {
+          "id": "seaglass-alpha-free",
+          "name": "Seaglass Alpha Free",
+          "context": 1048576
         },
         {
           "id": "nemotron-3.5-lightning-free",
@@ -31,39 +51,19 @@
           "context": 200000
         },
         {
-          "id": "hy4-flash-free",
-          "name": "Hy4 flash Free",
-          "context": 1048576
-        },
-        {
-          "id": "seaglass-alpha-free",
-          "name": "Seaglass Alpha Free",
-          "context": 1048576
-        },
-        {
-          "id": "muse-ember-1.1-free",
-          "name": "Muse Ember 1.1 Free",
-          "context": 1048576
-        },
-        {
-          "id": "subq-savant-1.4-free",
-          "name": "SubQ Savant 1.4 Free",
-          "context": 4194304
-        },
-        {
-          "id": "deepseek-v4.1-flash-free",
-          "name": "DeepSeek V4.1 Flash Free",
-          "context": 200000
-        },
-        {
-          "id": "flint-v1.1-free",
-          "name": "Flint 1.1 Free",
-          "context": 262144
-        },
-        {
           "id": "big-pickle",
           "name": "Big Pickle",
           "context": 200000
+        },
+        {
+          "id": "tidepool-alpha-free",
+          "name": "Tidepool Alpha Free",
+          "context": 1048576
+        },
+        {
+          "id": "iceman-free",
+          "name": "Iceman Free",
+          "context": 262144
         }
       ]
     },
