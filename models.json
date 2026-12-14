@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-13T13:18:43.037Z",
+  "generatedAt": "2026-12-14T07:47:27.415Z",
   "providers": {
     "zen": {
       "name": "OpenCode Zen",
       "baseURL": "https://opencode.ai/inference/openai/v1",
       "free": [
         {
-          "id": "tidepool-alpha-free",
-          "name": "Tidepool Alpha Free",
-          "context": 1048576
+          "id": "mimo-v2.6-flash-free",
+          "name": "MiMo-V2.6-Flash Free",
+          "context": 200000
         },
         {
           "id": "nemotron-3.5-lightning-free",
@@ -16,9 +16,29 @@
           "context": 262144
         },
         {
-          "id": "mimo-v2.6-flash-free",
-          "name": "MiMo-V2.6-Flash Free",
+          "id": "muse-ember-1.1-free",
+          "name": "Muse Ember 1.1 Free",
+          "context": 1048576
+        },
+        {
+          "id": "big-pickle",
+          "name": "Big Pickle",
           "context": 200000
+        },
+        {
+          "id": "tidepool-alpha-free",
+          "name": "Tidepool Alpha Free",
+          "context": 1048576
+        },
+        {
+          "id": "flint-v1.1-free",
+          "name": "Flint 1.1 Free",
+          "context": 262144
+        },
+        {
+          "id": "nemotron-3.5-super-vl-free",
+          "name": "Nemotron 3.5 Super VL Free",
+          "context": 1048576
         },
         {
           "id": "subq-savant-1.4-free",
@@ -31,11 +51,6 @@
           "context": 262144
         },
         {
-          "id": "nemotron-3.5-super-vl-free",
-          "name": "Nemotron 3.5 Super VL Free",
-          "context": 1048576
-        },
-        {
           "id": "deepseek-v4.1-flash-free",
           "name": "DeepSeek V4.1 Flash Free",
           "context": 200000
@@ -44,21 +59,6 @@
           "id": "hy4-flash-free",
           "name": "Hy4 flash Free",
           "context": 1048576
-        },
-        {
-          "id": "flint-v1.1-free",
-          "name": "Flint 1.1 Free",
-          "context": 262144
-        },
-        {
-          "id": "muse-ember-1.1-free",
-          "name": "Muse Ember 1.1 Free",
-          "context": 1048576
-        },
-        {
-          "id": "big-pickle",
-          "name": "Big Pickle",
-          "context": 200000
         }
       ]
     },
@@ -107,12 +107,6 @@
           "id": "free/glm-5.3-flashx",
           "name": "GLM 5.3 FlashX",
           "weight": 5,
-          "context": "1M"
-        },
-        {
-          "id": "free/gemini-4-hydrogen",
-          "name": "Gemini 4 Hydrogen",
-          "weight": 7,
           "context": "1M"
         },
         {
