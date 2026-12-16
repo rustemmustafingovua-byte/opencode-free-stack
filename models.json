@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-16T05:53:46.141Z",
+  "generatedAt": "2026-12-16T17:07:01.481Z",
   "providers": {
     "zen": {
       "name": "OpenCode Zen",
       "baseURL": "https://opencode.ai/inference/openai/v1",
       "free": [
         {
-          "id": "flint-v1.1-free",
-          "name": "Flint 1.1 Free",
-          "context": 262144
+          "id": "mimo-v2.6-flash-free",
+          "name": "MiMo-V2.6-Flash Free",
+          "context": 200000
         },
         {
           "id": "tidepool-alpha-free",
@@ -16,24 +16,9 @@
           "context": 1048576
         },
         {
-          "id": "nemotron-3.5-super-vl-free",
-          "name": "Nemotron 3.5 Super VL Free",
-          "context": 1048576
-        },
-        {
-          "id": "iceman-free",
-          "name": "Iceman Free",
-          "context": 262144
-        },
-        {
-          "id": "muse-ember-1.1-free",
-          "name": "Muse Ember 1.1 Free",
-          "context": 1048576
-        },
-        {
-          "id": "mimo-v2.6-flash-free",
-          "name": "MiMo-V2.6-Flash Free",
-          "context": 200000
+          "id": "subq-savant-1.4-free",
+          "name": "SubQ Savant 1.4 Free",
+          "context": 4194304
         },
         {
           "id": "hy4-flash-free",
@@ -41,9 +26,24 @@
           "context": 1048576
         },
         {
-          "id": "subq-savant-1.4-free",
-          "name": "SubQ Savant 1.4 Free",
-          "context": 4194304
+          "id": "flint-v1.1-free",
+          "name": "Flint 1.1 Free",
+          "context": 262144
+        },
+        {
+          "id": "nemotron-3.5-super-vl-free",
+          "name": "Nemotron 3.5 Super VL Free",
+          "context": 1048576
+        },
+        {
+          "id": "muse-ember-1.1-free",
+          "name": "Muse Ember 1.1 Free",
+          "context": 1048576
+        },
+        {
+          "id": "iceman-free",
+          "name": "Iceman Free",
+          "context": 262144
         },
         {
           "id": "big-pickle",
