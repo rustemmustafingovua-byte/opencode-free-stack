@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-18T12:34:59.873Z",
+  "generatedAt": "2026-12-18T21:54:09.232Z",
   "providers": {
     "zen": {
       "name": "OpenCode Zen",
       "baseURL": "https://opencode.ai/inference/openai/v1",
       "free": [
         {
-          "id": "iceman-free",
-          "name": "Iceman Free",
-          "context": 262144
+          "id": "muse-ember-1.1-free",
+          "name": "Muse Ember 1.1 Free",
+          "context": 1048576
         },
         {
-          "id": "subq-savant-1.4-free",
-          "name": "SubQ Savant 1.4 Free",
-          "context": 4194304
+          "id": "hy4-flash-free",
+          "name": "Hy4 flash Free",
+          "context": 1048576
         },
         {
           "id": "deepseek-v4.1-flash-free",
@@ -31,14 +31,14 @@
           "context": 200000
         },
         {
+          "id": "subq-savant-1.4-free",
+          "name": "SubQ Savant 1.4 Free",
+          "context": 4194304
+        },
+        {
           "id": "big-pickle",
           "name": "Big Pickle",
           "context": 200000
-        },
-        {
-          "id": "muse-ember-1.1-free",
-          "name": "Muse Ember 1.1 Free",
-          "context": 1048576
         },
         {
           "id": "flint-v1.1-free",
@@ -46,14 +46,14 @@
           "context": 262144
         },
         {
-          "id": "hy4-flash-free",
-          "name": "Hy4 flash Free",
-          "context": 1048576
-        },
-        {
           "id": "nemotron-3.5-super-vl-free",
           "name": "Nemotron 3.5 Super VL Free",
           "context": 1048576
+        },
+        {
+          "id": "iceman-free",
+          "name": "Iceman Free",
+          "context": 262144
         }
       ]
     },
@@ -62,6 +62,12 @@
       "baseURL": "https://api.apinex.bond/v1",
       "freeDailyTokens": 10000000,
       "free": [
+        {
+          "id": "free/qwen4-35B-A3B",
+          "name": "Qwen4 35B A3B",
+          "weight": 5,
+          "context": "1M"
+        },
         {
           "id": "free/kimi-k3",
           "name": "Kimi K3",
