@@ -1,25 +1,10 @@
 {
-  "generatedAt": "2026-12-18T21:54:09.232Z",
+  "generatedAt": "2026-12-19T05:01:23.628Z",
   "providers": {
     "zen": {
       "name": "OpenCode Zen",
       "baseURL": "https://opencode.ai/inference/openai/v1",
       "free": [
-        {
-          "id": "muse-ember-1.1-free",
-          "name": "Muse Ember 1.1 Free",
-          "context": 1048576
-        },
-        {
-          "id": "hy4-flash-free",
-          "name": "Hy4 flash Free",
-          "context": 1048576
-        },
-        {
-          "id": "deepseek-v4.1-flash-free",
-          "name": "DeepSeek V4.1 Flash 1214 Free",
-          "context": 200000
-        },
         {
           "id": "nemotron-3.5-lightning-free",
           "name": "Nemotron 3.5 Lightning Free",
@@ -31,14 +16,29 @@
           "context": 200000
         },
         {
+          "id": "hy4-flash-free",
+          "name": "Hy4 flash Free",
+          "context": 1048576
+        },
+        {
           "id": "subq-savant-1.4-free",
           "name": "SubQ Savant 1.4 Free",
           "context": 4194304
         },
         {
+          "id": "deepseek-v4.1-flash-free",
+          "name": "DeepSeek V4.1 Flash 1214 Free",
+          "context": 200000
+        },
+        {
           "id": "big-pickle",
           "name": "Big Pickle",
           "context": 200000
+        },
+        {
+          "id": "muse-ember-1.1-free",
+          "name": "Muse Ember 1.1 Free",
+          "context": 1048576
         },
         {
           "id": "flint-v1.1-free",
