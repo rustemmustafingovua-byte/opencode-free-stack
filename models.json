@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-12-22T13:53:40.099Z",
+  "generatedAt": "2026-12-22T22:59:27.852Z",
   "providers": {
     "zen": {
       "name": "OpenCode Zen",
       "baseURL": "https://opencode.ai/inference/openai/v1",
       "free": [
         {
-          "id": "deepseek-v4.1-flash-free",
-          "name": "DeepSeek V4.1 Flash 1214 Free",
-          "context": 200000
-        },
-        {
-          "id": "nemotron-3.5-lightning-free",
-          "name": "Nemotron 3.5 Lightning Free",
-          "context": 262144
+          "id": "hy4-flash-free",
+          "name": "Hy4 flash Free",
+          "context": 1048576
         },
         {
           "id": "nemotron-3.5-super-vl-free",
@@ -21,9 +16,14 @@
           "context": 1048576
         },
         {
-          "id": "hy4-flash-free",
-          "name": "Hy4 flash Free",
+          "id": "muse-ember-1.1-free",
+          "name": "Muse Ember 1.1 Free",
           "context": 1048576
+        },
+        {
+          "id": "deepseek-v4.1-flash-free",
+          "name": "DeepSeek V4.1 Flash 1214 Free",
+          "context": 200000
         },
         {
           "id": "flint-v1.1-free",
@@ -31,9 +31,19 @@
           "context": 262144
         },
         {
-          "id": "muse-ember-1.1-free",
-          "name": "Muse Ember 1.1 Free",
-          "context": 1048576
+          "id": "big-pickle",
+          "name": "Big Pickle",
+          "context": 200000
+        },
+        {
+          "id": "subq-savant-1.4-free",
+          "name": "SubQ Savant 1.4 Free",
+          "context": 4194304
+        },
+        {
+          "id": "nemotron-3.5-lightning-free",
+          "name": "Nemotron 3.5 Lightning Free",
+          "context": 262144
         },
         {
           "id": "mimo-v2.6-flash-free",
@@ -41,19 +51,9 @@
           "context": 200000
         },
         {
-          "id": "big-pickle",
-          "name": "Big Pickle",
-          "context": 200000
-        },
-        {
           "id": "iceman-free",
           "name": "Iceman Free",
           "context": 262144
-        },
-        {
-          "id": "subq-savant-1.4-free",
-          "name": "SubQ Savant 1.4 Free",
-          "context": 4194304
         }
       ]
     },
@@ -62,6 +62,12 @@
       "baseURL": "https://api.apinex.bond/v1",
       "freeDailyTokens": 10000000,
       "free": [
+        {
+          "id": "free/deepseek-v4.1-flash-1214",
+          "name": "Deepseek V4.1 Flash 1214",
+          "weight": 5,
+          "context": "1M"
+        },
         {
           "id": "free/qwen4-35B-A3B",
           "name": "Qwen4 35B A3B",
