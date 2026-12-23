@@ -1,30 +1,10 @@
 {
-  "generatedAt": "2026-12-23T13:38:46.411Z",
+  "generatedAt": "2026-12-23T22:51:49.900Z",
   "providers": {
     "zen": {
       "name": "OpenCode Zen",
       "baseURL": "https://opencode.ai/inference/openai/v1",
       "free": [
-        {
-          "id": "subq-savant-1.4-free",
-          "name": "SubQ Savant 1.4 Free",
-          "context": 4194304
-        },
-        {
-          "id": "mimo-v2.6-flash-free",
-          "name": "MiMo-V2.6-Flash Free",
-          "context": 200000
-        },
-        {
-          "id": "hy4-flash-free",
-          "name": "Hy4 flash Free",
-          "context": 1048576
-        },
-        {
-          "id": "iceman-free",
-          "name": "Iceman Free",
-          "context": 262144
-        },
         {
           "id": "nemotron-3.5-super-vl-free",
           "name": "Nemotron 3.5 Super VL Free",
@@ -36,13 +16,23 @@
           "context": 262144
         },
         {
-          "id": "big-pickle",
-          "name": "Big Pickle",
+          "id": "mimo-v2.6-flash-free",
+          "name": "MiMo-V2.6-Flash Free",
           "context": 200000
         },
         {
-          "id": "deepseek-v4.1-flash-free",
-          "name": "DeepSeek V4.1 Flash 1214 Free",
+          "id": "muse-ember-1.1-free",
+          "name": "Muse Ember 1.1 Free",
+          "context": 1048576
+        },
+        {
+          "id": "hy4-flash-free",
+          "name": "Hy4 flash Free",
+          "context": 1048576
+        },
+        {
+          "id": "big-pickle",
+          "name": "Big Pickle",
           "context": 200000
         },
         {
@@ -51,9 +41,14 @@
           "context": 262144
         },
         {
-          "id": "muse-ember-1.1-free",
-          "name": "Muse Ember 1.1 Free",
-          "context": 1048576
+          "id": "deepseek-v4.1-flash-free",
+          "name": "DeepSeek V4.1 Flash 1214 Free",
+          "context": 200000
+        },
+        {
+          "id": "iceman-free",
+          "name": "Iceman Free",
+          "context": 262144
         }
       ]
     },
