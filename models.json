@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T22:51:49.900Z",
+  "generatedAt": "2026-12-24T05:57:26.330Z",
   "providers": {
     "zen": {
       "name": "OpenCode Zen",
@@ -11,28 +11,13 @@
           "context": 1048576
         },
         {
-          "id": "flint-v1.1-free",
-          "name": "Flint 1.1 Free",
-          "context": 262144
+          "id": "deepseek-v4.1-flash-free",
+          "name": "DeepSeek V4.1 Flash 1214 Free",
+          "context": 200000
         },
         {
           "id": "mimo-v2.6-flash-free",
           "name": "MiMo-V2.6-Flash Free",
-          "context": 200000
-        },
-        {
-          "id": "muse-ember-1.1-free",
-          "name": "Muse Ember 1.1 Free",
-          "context": 1048576
-        },
-        {
-          "id": "hy4-flash-free",
-          "name": "Hy4 flash Free",
-          "context": 1048576
-        },
-        {
-          "id": "big-pickle",
-          "name": "Big Pickle",
           "context": 200000
         },
         {
@@ -41,9 +26,24 @@
           "context": 262144
         },
         {
-          "id": "deepseek-v4.1-flash-free",
-          "name": "DeepSeek V4.1 Flash 1214 Free",
+          "id": "big-pickle",
+          "name": "Big Pickle",
           "context": 200000
+        },
+        {
+          "id": "flint-v1.1-free",
+          "name": "Flint 1.1 Free",
+          "context": 262144
+        },
+        {
+          "id": "muse-ember-1.1-free",
+          "name": "Muse Ember 1.1 Free",
+          "context": 1048576
+        },
+        {
+          "id": "hy4-flash-free",
+          "name": "Hy4.1 flash Free",
+          "context": 1048576
         },
         {
           "id": "iceman-free",
