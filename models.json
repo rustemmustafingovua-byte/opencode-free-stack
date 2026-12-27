@@ -1,20 +1,10 @@
 {
-  "generatedAt": "2026-12-27T13:05:18.315Z",
+  "generatedAt": "2026-12-27T22:10:15.591Z",
   "providers": {
     "zen": {
       "name": "OpenCode Zen",
       "baseURL": "https://opencode.ai/inference/openai/v1",
       "free": [
-        {
-          "id": "deepseek-v4.1-flash-free",
-          "name": "DeepSeek V4.1 Flash 1214 Free",
-          "context": 200000
-        },
-        {
-          "id": "nemotron-3.5-super-vl-free",
-          "name": "Nemotron 3.5 Super VL Free",
-          "context": 1048576
-        },
         {
           "id": "hy4-flash-free",
           "name": "Hy4.1 flash Free",
@@ -26,13 +16,13 @@
           "context": 200000
         },
         {
-          "id": "nemotron-3.5-lightning-free",
-          "name": "Nemotron 3.5 Lightning Free",
-          "context": 262144
+          "id": "nemotron-3.5-super-vl-free",
+          "name": "Nemotron 3.5 Super VL Free",
+          "context": 1048576
         },
         {
-          "id": "iceman-free",
-          "name": "Iceman Free",
+          "id": "nemotron-3.5-lightning-free",
+          "name": "Nemotron 3.5 Lightning Free",
           "context": 262144
         },
         {
@@ -49,6 +39,16 @@
           "id": "muse-ember-1.1-free",
           "name": "Muse Ember 1.1 Free",
           "context": 1048576
+        },
+        {
+          "id": "deepseek-v4.1-flash-free",
+          "name": "DeepSeek V4.1 Flash 1214 Free",
+          "context": 200000
+        },
+        {
+          "id": "iceman-free",
+          "name": "Iceman Free",
+          "context": 262144
         }
       ]
     },
