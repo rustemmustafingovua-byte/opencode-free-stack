@@ -1,38 +1,13 @@
 {
-  "generatedAt": "2026-12-29T14:55:43.485Z",
+  "generatedAt": "2026-12-29T23:30:14.342Z",
   "providers": {
     "zen": {
       "name": "OpenCode Zen",
       "baseURL": "https://opencode.ai/inference/openai/v1",
       "free": [
         {
-          "id": "flint-v1.1-free",
-          "name": "Flint 1.1 Free",
-          "context": 262144
-        },
-        {
-          "id": "iceman-free",
-          "name": "Iceman Free",
-          "context": 262144
-        },
-        {
-          "id": "nemotron-3.5-lightning-free",
-          "name": "Nemotron 3.5 Lightning Free",
-          "context": 262144
-        },
-        {
-          "id": "muse-ember-1.1-free",
-          "name": "Muse Ember 1.1 Free",
-          "context": 1048576
-        },
-        {
-          "id": "nemotron-3.5-super-vl-free",
-          "name": "Nemotron 3.5 Super VL Free",
-          "context": 1048576
-        },
-        {
-          "id": "deepseek-v4.1-flash-free",
-          "name": "DeepSeek V4.1 Flash 1214 Free",
+          "id": "big-pickle",
+          "name": "Big Pickle",
           "context": 200000
         },
         {
@@ -41,14 +16,39 @@
           "context": 200000
         },
         {
+          "id": "nemotron-3.5-lightning-free",
+          "name": "Nemotron 3.5 Lightning Free",
+          "context": 262144
+        },
+        {
+          "id": "iceman-free",
+          "name": "Iceman Free",
+          "context": 262144
+        },
+        {
+          "id": "muse-ember-1.1-free",
+          "name": "Muse Ember 1.1 Free",
+          "context": 1048576
+        },
+        {
+          "id": "deepseek-v4.1-flash-free",
+          "name": "DeepSeek V4.1 Flash 1214 Free",
+          "context": 200000
+        },
+        {
           "id": "hy4-flash-free",
           "name": "Hy4.1 flash Free",
           "context": 1048576
         },
         {
-          "id": "big-pickle",
-          "name": "Big Pickle",
-          "context": 200000
+          "id": "flint-v1.1-free",
+          "name": "Flint 1.1 Free",
+          "context": 262144
+        },
+        {
+          "id": "nemotron-3.5-super-vl-free",
+          "name": "Nemotron 3.5 Super VL Free",
+          "context": 1048576
         }
       ]
     },
@@ -57,6 +57,12 @@
       "baseURL": "https://api.apinex.bond/v1",
       "freeDailyTokens": 10000000,
       "free": [
+        {
+          "id": "free/hy4.1-flash",
+          "name": "Hy 4.1 Flash",
+          "weight": 4,
+          "context": "1M"
+        },
         {
           "id": "free/deepseek-v4.1-flash-1214",
           "name": "Deepseek V4.1 Flash 1214",
